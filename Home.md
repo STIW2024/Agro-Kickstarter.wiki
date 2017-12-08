@@ -3,7 +3,7 @@
 
 **Our Software Specifications ! **
 
-        **Functional Requirements	**
+        **Functional Requirements**
 1. **Login / Sign up**	
 	Users are required to login with registered ID and password or access using Facebook in order to start a project 
         or fund a project	
@@ -46,7 +46,7 @@
 8.	**Information System Manage (Web Admin)	**
 	Admin are able to remove any irrelevant project	
 
-        **Non-Functional Requiremen**t
+        **Non-Functional Requirement**
 	
 1.	**Security**	
 	Users must have an account in order to start a project or donate to a project 	
