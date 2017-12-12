@@ -9,7 +9,7 @@
         or fund a project	
 	> Users may change and reset their password 
 		
-2. 	**Start a Project**
+2. 	**Compose a Project**
 	> Users are required to fill up a complete personal information to start a project
 	
 	> Users are required to include project description with detailed information about the 
@@ -17,9 +17,7 @@
 
 	> Users are required to set the fund goal of the project and the period of funding.
 	
-	> Users are allowed to update their project information and progression	
-
-	> Unreasonable project or amount of fund will be cut off by webpage administrator	
+	> Users are allowed to update their project information and progression		
 	
 	
 3.	**Donate to a Project**	
@@ -29,12 +27,14 @@
 
 	> Users will automatically subscribe to the project that he/she donated to follow up the project process 	
 		
-4.	**View Status/Information of a Project**
-	> Users are able to read all the projects on the website 	
+4.	**Manage Projects**
+	> Users are able to view all the projects they have composed or subscribed to
 
-	> Users are allowed to contact the project representatives for enquiries	
+	> Users are allowed to update their project information	
 
-	> Project representatives and users should be able to view the current funding of a project and the remaining  period of funding	
+	> Users are allowed to delete their projects from the website
+
+        >Composers and users should be able to view information about subscribed projects and the current funding of a project and the remaining period of funding	
 		
 5.	**Feedback**	
 	> Users are allowed to leave their opinion on the comment box	
@@ -50,10 +50,11 @@
 7.	**Featuring**
 	> Users are allowed to share the project on social media	
 		
-8.	**Information System Manage (Web Admin)**
-	> Admin are able to remove any irrelevant project	
+8.	**Manage Information System(Web Admin)**
+	> Admin are able to remove any irrelevant project that violate the terms and condition or are irrelevant	
 
-
+9.      **Contact Customer Support**
+        > Users are able to contact the customer support of the website for any problems or enquiry
 
 **Non-Functional Requirement**
 	
