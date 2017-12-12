@@ -48,7 +48,7 @@
 	
 	
 7.	**Featuring**
-	> Users are allowed to share the project on social media	
+	> Admin will pick a featured project of the month to promote it	
 		
 8.	**Manage Information System(Web Admin)**
 	> Admin are able to remove any irrelevant project that violate the terms and condition or are irrelevant	
