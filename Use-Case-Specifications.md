@@ -195,6 +195,10 @@ subscribed.
 
 > Users are allowed to delete their projects from the website
 
+**A2) Comment**
+
+> User are allowed to comment on projects
+
 
 **Exceptional Flow**
 
