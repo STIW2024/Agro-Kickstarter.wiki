@@ -1,1 +1,1 @@
-![](https://github.com/STIW2024/Agro-Kickstarter/blob/246105/User%20Manual.pdf)
+[Click here to view the user manual!](https://github.com/STIW2024/Agro-Kickstarter/blob/246105/User%20Manual.pdf)
