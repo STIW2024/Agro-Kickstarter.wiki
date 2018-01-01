@@ -32,7 +32,7 @@
 
 	> Users are allowed to update their project information	
 
-	> Users are allowed to delete their projects from the website
+	
 
     >Composers and users should be able to view information about subscribed projects and the current funding of a 
         >project and the remaining period of funding	
