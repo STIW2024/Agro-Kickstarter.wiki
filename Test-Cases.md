@@ -1,1 +1,1 @@
-[Click here for Test Case!][[https://github.com/STIW2024/Agro-Kickstarter/blob/246105/testcase.pdf]]
+[Click here to view the test cases!](https://github.com/STIW2024/Agro-Kickstarter/blob/246105/testcase.pdf)
