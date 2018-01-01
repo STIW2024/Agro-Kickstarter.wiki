@@ -51,9 +51,6 @@
 8.	**Manage Information System(Web Admin)**
 	> Admin are able to remove any irrelevant project that violate the terms and condition or are irrelevant	
 
-9.    **Contact Customer Support**  
-        > Users are able to contact the customer support of the website for any problems or enquiry
-
 **Non-Functional Requirement**
 	
 1.	**Security**	
