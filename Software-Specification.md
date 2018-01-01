@@ -34,7 +34,8 @@
 
 	> Users are allowed to delete their projects from the website
 
-        >Composers and users should be able to view information about subscribed projects and the current funding of a project and the remaining period of funding	
+    >Composers and users should be able to view information about subscribed projects and the current funding of a 
+        >project and the remaining period of funding	
 		
 5.	**Feedback**	
 	> Users are allowed to leave their opinion on the comment box	
@@ -53,7 +54,7 @@
 8.	**Manage Information System(Web Admin)**
 	> Admin are able to remove any irrelevant project that violate the terms and condition or are irrelevant	
 
-9.      **Contact Customer Support**
+9.    **Contact Customer Support**  
         > Users are able to contact the customer support of the website for any problems or enquiry
 
 **Non-Functional Requirement**
