@@ -37,19 +37,16 @@
     >Composers and users should be able to view information about subscribed projects and the current funding of a 
         >project and the remaining period of funding	
 		
-5.	**Feedback**	
+5.	**Comment**	
 	> Users are allowed to leave their opinion on the comment box	
 
 	> Users are able to read the comment made by other users	
 		
 6.	**Search/Sort**	
 	> Users can search the project type that they wish to view by entering keyword in the search bar
-	
 		
-	
-	
 7.	**Featuring**
-	> Admin will pick a featured project of the month to promote it	
+	> User can view the featured project of the month
 		
 8.	**Manage Information System(Web Admin)**
 	> Admin are able to remove any irrelevant project that violate the terms and condition or are irrelevant	
