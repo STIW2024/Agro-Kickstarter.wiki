@@ -35,7 +35,7 @@
 	
 
     >Composers and users should be able to view information about subscribed projects and the current funding of a 
-        >project and the remaining period of funding	
+     project and the remaining period of funding	
 		
 5.	**Comment**	
 	> Users are allowed to leave their opinion on the comment box	
